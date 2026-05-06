@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+  background: #dbdada;
+  padding-bottom: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e4e2e2;
+  padding: 20px;
+  border-bottom: 3px solid #333;
+}
+
+.title h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.logo {
+  width: 100px;
+}
+
+/* CARD */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffcfc;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  gap: 20px;
+}
+
+/* INI KUNCINYA */
+.card.reverse {
+  flex-direction: row-reverse;
+}
+
+/* TEXT */
+.text {
+  flex: 1;
+}
+
+.text.center {
+  text-align: center;
+}
+
+.text h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.text p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* IMAGE */
+.img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 20px;
+}
